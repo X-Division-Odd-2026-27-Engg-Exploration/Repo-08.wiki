@@ -36,6 +36,6 @@ The coconut scraping machine operates using an electric motor that rotates a sta
 5.Adjustable clamp for secure attachment.\
 6.Collection tray for easy collection of grated coconut.\
 7.ON/OFF switch for convenient operation.\
-8.Reduced manual effort compared with traditional hand scraping.\
+8.Reduced manual effort compared with traditional hand scraping.
 
 
