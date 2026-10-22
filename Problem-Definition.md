@@ -48,6 +48,10 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 .xl65
+	{font-size:16.0pt;
+	font-weight:700;
+	text-align:center;}
+.xl66
 	{white-space:normal;}
 -->
 </style>
@@ -56,8 +60,9 @@ td
 <body link="#1155CC" vlink="#1155CC">
 
 
-Design a fully automatic coconut scraping machine that is able   to perform an accurate and hygienic scraping process. This machine should be   easily portable and user-friendly. It should not exceed 1.5 × 1.5 feet in   size and should be able to scrape half a coconut shell within 45 to 60   seconds.          The expected budget is ₹3000, and should work continuously. An alert   message should be given to the user after completing the scraping of ½   coconut, and should stop scraping once the process is completed. A tray   should be provided below the coconut to collect the scraped coconut. | Design a fully   automatic coconut scraping machine that is able to perform an accurate and   hygienic scraping process. This machine should be easily portable and   user-friendly. It should not exceed 1.5 × 1.5 feet in size and should be able   to scrape half a coconut shell within 45 to 60 seconds.          The expected budget is ₹7,000, and should work continuously. An alert   message should be given to the user after completing the scraping of ½   coconut, and should stop scraping once the process is completed. A tray   should be provided below the coconut to collect the scraped coconut. Lastly,   an outer transparent shield should be added to the machine from the top for   safety and visibility.
--- | --
+Problem Definition
+--
+Design a fully automatic coconut scraping machine that is able   to perform an accurate and hygienic scraping process. This machine should be   easily portable and user-friendly. It should not exceed 1.5 × 1.5 feet in   size and should be able to scrape half a coconut shell within 45 to 60   seconds.          The expected budget is ₹3000, and should work continuously. An alert   message should be given to the user after completing the scraping of ½   coconut, and should stop scraping once the process is completed. A tray   should be provided below the coconut to collect the scraped coconut.
 
 
 
