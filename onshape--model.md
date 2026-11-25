@@ -1,18 +1,18 @@
 **MOTOR**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/31c5b64f-f6b2-4125-8fc1-5f95468fc12d" />
-MOTOR CLAMP****
+**MOTOR CLAMP**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/0731bbd6-5c4a-48d5-af46-6fbfb45f713b" />
-ROD****
+**ROD**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/2277d230-f344-40a8-8d6a-50945b5010ba" />
-SCREW THREAD****
+**SCREW THREAD**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/785afa32-2d23-40ab-8829-961fd2e67f87" />
-THREADED ROD****
+**THREADED ROD**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/8da85ba6-2d9b-435d-b3a3-d55e5d10c994" />
-MOTOR AND THREAD HOLDER****
+**MOTOR AND THREAD HOLDER**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/5138da15-b869-46aa-b34e-5180eebc2334" />
-NUT****
+**NUT**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/cc75634f-89a4-405e-9ad7-f194dc05567d" />
-MOTOR CLAMP****
+**MOTOR CLAMP**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/00ab149d-1568-44c5-a5af-834db63dce44" />
 RECTANGULAR BASE****
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/980d46c0-2a5b-4b7e-b787-f694f91f32b0" />
