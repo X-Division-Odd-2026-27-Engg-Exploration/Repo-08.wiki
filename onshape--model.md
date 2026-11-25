@@ -14,21 +14,21 @@
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/cc75634f-89a4-405e-9ad7-f194dc05567d" />
 **MOTOR CLAMP**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/00ab149d-1568-44c5-a5af-834db63dce44" />
-RECTANGULAR BASE****
+**RECTANGULAR BASE**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/980d46c0-2a5b-4b7e-b787-f694f91f32b0" />
-COCONUT HOLDER****
+**COCONUT HOLDER**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/6de8b05b-2d6d-45b2-a07c-4f6c1c8520cd" />
-COCNUT****
+**COCNUT**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/2c35008c-4826-4555-8b2c-ca3ea56333c0" />
-COLLECTION TRAY ****
+**COLLECTION TRAY **
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/6a562a38-9986-4189-a418-269f3dc42ccb" />
-SHAFT****
+**SHAFT**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/c65ef05a-725f-4f4d-96e3-6c826b381a24" />
-CUBE****
+**CUBE**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/1bcff3de-c986-4f1b-95bc-55e9cc46779b" />
-BLADE****
+**BLADE**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/0d4a02b4-57a9-4c9e-bf41-b9dea352f11e" />
-COCONUT SCRAPING MACHINE****
+**COCONUT SCRAPING MACHINE**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/1d841020-9376-4081-90ca-07f463f6228f" />
 
 
