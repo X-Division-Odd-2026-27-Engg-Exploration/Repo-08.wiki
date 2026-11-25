@@ -34,6 +34,7 @@
 
 
 <img width="796" height="846" alt="Screenshot 2026-11-25 2 30 10 PM" src="https://github.com/user-attachments/assets/d30b61b6-c6a7-4b09-8b50-b8fb0ff91bf6" />
-<img width="1636" height="4168" alt="image" src="https://github.com/user-attachments/assets/0ee22ed0-4938-43fc-b9af-97598b62322c" />
+<img width="1220" height="905" alt="circuit" src="https://github.com/user-attachments/assets/0fdb74f6-ae98-41ce-96b8-dbadb8b282e3" />
+
 
 
