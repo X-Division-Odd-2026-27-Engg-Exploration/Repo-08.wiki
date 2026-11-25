@@ -1,4 +1,4 @@
-MOTOR****
+**MOTOR**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/31c5b64f-f6b2-4125-8fc1-5f95468fc12d" />
 MOTOR CLAMP****
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/0731bbd6-5c4a-48d5-af46-6fbfb45f713b" />
