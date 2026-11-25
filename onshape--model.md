@@ -20,7 +20,7 @@
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/6de8b05b-2d6d-45b2-a07c-4f6c1c8520cd" />
 **COCNUT**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/2c35008c-4826-4555-8b2c-ca3ea56333c0" />
-**COLLECTION TRAY **
+**COLLECTION TRAY**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/6a562a38-9986-4189-a418-269f3dc42ccb" />
 **SHAFT**
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/c65ef05a-725f-4f4d-96e3-6c826b381a24" />
