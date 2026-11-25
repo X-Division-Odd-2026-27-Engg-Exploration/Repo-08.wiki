@@ -32,5 +32,6 @@ COCONUT SCRAPING MACHINE****
 <img width="1674" height="888" alt="image" src="https://github.com/user-attachments/assets/1d841020-9376-4081-90ca-07f463f6228f" />
 
 
-
+<img width="1636" height="4168" alt="image" src="https://github.com/user-attachments/assets/f89f0e5c-53a3-4f35-8263-253e4547c72c" />
+<img width="796" height="846" alt="Screenshot 2026-11-25 2 30 10 PM" src="https://github.com/user-attachments/assets/d30b61b6-c6a7-4b09-8b50-b8fb0ff91bf6" />
 
